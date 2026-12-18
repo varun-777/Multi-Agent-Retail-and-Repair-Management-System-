@@ -1,2 +1,22 @@
+# Environment variables and secrets
 .env
 credentials.json
+.jwt_secret
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.vscode
