@@ -1,0 +1,18 @@
+# requirements.txt
+fastapi
+uvicorn
+jinja2
+python-multipart
+pymysql
+PyJWT
+argon2-cffi
+langchain
+langchain-groq
+langgraph
+chromadb
+python-dotenv
+pydantic
+python-telegram-bot
+gspread
+reportlab
+

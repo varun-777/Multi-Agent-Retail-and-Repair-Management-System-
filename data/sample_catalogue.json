@@ -1,0 +1,220 @@
+{
+  "_metadata": {
+    "business_name": "City Computers",
+    "data_disclaimer": "Demonstration sample catalogue data only. Specifications and prices are illustrative placeholders and not verified manufacturer specifications.",
+    "currency": "INR",
+    "default_low_stock_threshold": 5
+  },
+  "categories": [
+    "Laptops",
+    "Computer accessories",
+    "Printers",
+    "CCTV cameras"
+  ],
+  "products": {
+    "laptops": [
+      {
+        "product_id": "LAP-001",
+        "sku": "CC-LAP-AS-15I3",
+        "brand": "ApexTech",
+        "model": "BookLite 15 (Demo)",
+        "processor": "Intel Core i3-1315U (6-core)",
+        "ram": "8 GB DDR4",
+        "storage": "512 GB NVMe SSD",
+        "gpu": "Integrated UHD Graphics",
+        "display_size": "15.6 inch FHD IPS",
+        "operating_system": "Windows 11 Home",
+        "ports": "1x USB-C (Data/PD), 2x USB-A 3.2, 1x HDMI 1.4, 3.5mm Audio",
+        "price": 36990,
+        "available_stock": 14,
+        "warranty": "1 Year On-Site Warranty"
+      },
+      {
+        "product_id": "LAP-002",
+        "sku": "CC-LAP-NV-14R5",
+        "brand": "NovaPC",
+        "model": "ProWork 14 (Demo)",
+        "processor": "AMD Ryzen 5 7530U (6-core)",
+        "ram": "16 GB DDR4",
+        "storage": "512 GB NVMe SSD",
+        "gpu": "Integrated Radeon Graphics",
+        "display_size": "14.0 inch FHD Anti-Glare",
+        "operating_system": "Windows 11 Home",
+        "ports": "2x USB-C (DP Alt Mode + PD), 2x USB-A 3.2, 1x HDMI 2.0",
+        "price": 47990,
+        "available_stock": 9,
+        "warranty": "1 Year Standard + 1 Year Battery Warranty"
+      },
+      {
+        "product_id": "LAP-003",
+        "sku": "CC-LAP-VX-15I5",
+        "brand": "VortexBook",
+        "model": "Creator 15 (Demo)",
+        "processor": "Intel Core i5-13420H (8-core)",
+        "ram": "16 GB DDR5",
+        "storage": "1 TB NVMe SSD",
+        "gpu": "NVIDIA GeForce RTX 3050 6 GB",
+        "display_size": "15.6 inch FHD 144Hz IPS",
+        "operating_system": "Windows 11 Home",
+        "ports": "1x USB-C (Thunderbolt/DP), 3x USB-A 3.2, 1x HDMI 2.1, RJ45",
+        "price": 68990,
+        "available_stock": 4,
+        "warranty": "2 Years Comprehensive Warranty"
+      },
+      {
+        "product_id": "LAP-004",
+        "sku": "CC-LAP-VX-16I7",
+        "brand": "VortexBook",
+        "model": "StudioX 16 (Demo)",
+        "processor": "Intel Core i7-13700H (14-core)",
+        "ram": "32 GB DDR5",
+        "storage": "1 TB Gen4 NVMe SSD",
+        "gpu": "NVIDIA GeForce RTX 4060 8 GB",
+        "display_size": "16.0 inch QHD+ 165Hz",
+        "operating_system": "Windows 11 Pro",
+        "ports": "2x USB-C (Thunderbolt 4), 2x USB-A 3.2, 1x HDMI 2.1, SD Reader",
+        "price": 114990,
+        "available_stock": 2,
+        "warranty": "2 Years On-Site Pro Support"
+      }
+    ],
+    "computer_accessories": [
+      {
+        "product_id": "ACC-001",
+        "sku": "CC-ACC-KL-M240",
+        "brand": "KeyCraft",
+        "model": "GlideWireless M240 (Demo)",
+        "accessory_type": "Wireless Optical Mouse",
+        "compatibility": "Windows, macOS, Linux, ChromeOS (USB-A receiver + Bluetooth 5.1)",
+        "important_specifications": "1600/2400/3200 adjustable DPI, silent switches, 12-month AA battery life",
+        "price": 1199,
+        "available_stock": 28,
+        "warranty": "1 Year Replacement Warranty"
+      },
+      {
+        "product_id": "ACC-002",
+        "sku": "CC-ACC-KL-MK84",
+        "brand": "KeyCraft",
+        "model": "TactilePro 84 (Demo)",
+        "accessory_type": "Mechanical Keyboard",
+        "compatibility": "Windows, macOS (Wired USB-C / Detachable USB-C to USB-A cable)",
+        "important_specifications": "84-key compact layout, hot-swappable tactile brown switches, white backlight",
+        "price": 3499,
+        "available_stock": 12,
+        "warranty": "1 Year Carry-In Warranty"
+      },
+      {
+        "product_id": "ACC-003",
+        "sku": "CC-ACC-PT-HB71",
+        "brand": "PortLink",
+        "model": "OmniDock 7-in-1 (Demo)",
+        "accessory_type": "USB-C Multiport Hub",
+        "compatibility": "Laptops with USB-C supporting DP Alt Mode and Power Delivery (e.g., NovaPC ProWork 14, VortexBook Creator 15/StudioX 16)",
+        "important_specifications": "HDMI 4K@60Hz, 100W USB-C PD passthrough, 2x USB-A 3.0, RJ45 Gigabit Ethernet, SD/TF slots",
+        "price": 2499,
+        "available_stock": 3,
+        "warranty": "18 Months Manufacturer Warranty"
+      },
+      {
+        "product_id": "ACC-004",
+        "sku": "CC-ACC-DV-SSD1T",
+        "brand": "DataVault",
+        "model": "PocketNVMe 1TB (Demo)",
+        "accessory_type": "External Portable SSD",
+        "compatibility": "USB-C and USB-A laptops/desktops (Windows, macOS, Linux)",
+        "important_specifications": "1 TB capacity, USB 3.2 Gen 2 (up to 1000 MB/s read), aluminum shock-resistant shell",
+        "price": 6999,
+        "available_stock": 11,
+        "warranty": "3 Years Limited Warranty"
+      }
+    ],
+    "printers": [
+      {
+        "product_id": "PRT-001",
+        "sku": "CC-PRT-PJ-M110",
+        "brand": "PrintJet",
+        "model": "MonoLaser M110w (Demo)",
+        "printer_type": "Single-Function Laser Printer",
+        "printing_technology": "Monochrome Laser",
+        "connectivity": "Wi-Fi, USB 2.0",
+        "printing_speed": "20 ppm (A4 black)",
+        "color_or_monochrome": "Monochrome",
+        "price": 11490,
+        "available_stock": 7,
+        "warranty": "1 Year On-Site Warranty"
+      },
+      {
+        "product_id": "PRT-002",
+        "sku": "CC-PRT-OP-T420",
+        "brand": "OptiPage",
+        "model": "InkTank Smart 420 (Demo)",
+        "printer_type": "All-in-One Ink Tank (Print / Scan / Copy)",
+        "printing_technology": "Refillable Thermal Inkjet",
+        "connectivity": "Dual-Band Wi-Fi, Wi-Fi Direct, USB 2.0",
+        "printing_speed": "12 ppm black / 7 ppm color",
+        "color_or_monochrome": "Color",
+        "price": 14990,
+        "available_stock": 10,
+        "warranty": "1 Year or 30,000 Pages Warranty"
+      },
+      {
+        "product_id": "PRT-003",
+        "sku": "CC-PRT-PJ-C250",
+        "brand": "PrintJet",
+        "model": "OfficeColor C250dn (Demo)",
+        "printer_type": "Auto-Duplex Color Laser Printer",
+        "printing_technology": "Color Laser",
+        "connectivity": "Gigabit Ethernet, Wi-Fi, USB 2.0",
+        "printing_speed": "24 ppm black / 24 ppm color",
+        "color_or_monochrome": "Color",
+        "price": 26990,
+        "available_stock": 3,
+        "warranty": "1 Year On-Site Business Warranty"
+      }
+    ],
+    "cctv_cameras": [
+      {
+        "product_id": "CAM-001",
+        "sku": "CC-CAM-SV-D200",
+        "brand": "SafeVision",
+        "model": "HomeDome Wi-Fi 2MP (Demo)",
+        "camera_type": "Indoor Dome Camera",
+        "resolution": "1080p Full HD (2 MP)",
+        "night_vision": "Infrared Night Vision up to 10 m",
+        "connectivity": "2.4 GHz Wi-Fi, Mobile App",
+        "storage_support": "microSD up to 128 GB + Optional Cloud",
+        "price": 2499,
+        "available_stock": 16,
+        "warranty": "1 Year Warranty"
+      },
+      {
+        "product_id": "CAM-002",
+        "sku": "CC-CAM-SV-B400",
+        "brand": "SafeVision",
+        "model": "GuardBullet PoE 4MP (Demo)",
+        "camera_type": "Outdoor Weatherproof Bullet Camera (IP66)",
+        "resolution": "2K QHD (4 MP)",
+        "night_vision": "Smart Dual-Light Color Night Vision up to 30 m",
+        "connectivity": "RJ45 PoE Ethernet (ONVIF / NVR compatible)",
+        "storage_support": "NVR Network Storage + microSD up to 256 GB",
+        "price": 4799,
+        "available_stock": 4,
+        "warranty": "2 Years Warranty"
+      },
+      {
+        "product_id": "CAM-003",
+        "sku": "CC-CAM-GD-PT5",
+        "brand": "GuardEye",
+        "model": "ProPTZ 5MP Outdoor (Demo)",
+        "camera_type": "Pan-Tilt-Zoom Outdoor Camera (IP66)",
+        "resolution": "5 MP Super HD",
+        "night_vision": "IR + Warm Spotlight Night Vision up to 35 m",
+        "connectivity": "Wi-Fi + RJ45 Ethernet",
+        "storage_support": "microSD up to 512 GB + NVR Support",
+        "price": 6899,
+        "available_stock": 6,
+        "warranty": "2 Years On-Site Warranty"
+      }
+    ]
+  }
+}

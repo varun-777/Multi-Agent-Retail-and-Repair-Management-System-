@@ -1,0 +1,5 @@
+myenv/
+.env
+.jwt_secret
+__pycache__/
+credentials.json
